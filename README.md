@@ -117,9 +117,8 @@
 
 ## 📊 GitHub Statistikam
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&bg_color=1a1b27&title_color=58a6ff&text_color=c9d1d9)
+![GitHub Stats](https://vercel.com/abdullohraimovs-projects_icons=true&theme=tokyonight&bg_color=1a1b27&title_color=58a6ff&text_color=c9d1d9)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&bg_color=1a1b27&title_color=58a6ff)
 
 ---
 
@@ -167,10 +166,7 @@
 
 ## 💬 Aloqani O'rnatish
 
-[![Email](https://img.shields.io/badge/Email-contact%40example.com-red?style=for-the-badge&logo=gmail)](mailto:contact@example.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-yourprofile-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/yourprofile)
-[![Twitter](https://img.shields.io/badge/Twitter-%40yourhandle-1DA1F2?style=for-the-badge&logo=twitter)](https://twitter.com/yourhandle)
-[![Telegram](https://img.shields.io/badge/Telegram-yourhandle-0088cc?style=for-the-badge&logo=telegram)](https://t.me/yourhandle)
+[![Email](shuxrat.raimov.1607@gmail.com-red?style=for-the-badge&logo=gmail)](mailto:contact@example.com)
 
 ---
 
