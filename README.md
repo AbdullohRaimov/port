@@ -115,13 +115,6 @@
 
 ---
 
-## 📊 GitHub Statistikam
-
-![GitHub Stats](https://vercel.com/abdullohraimovs-projects_icons=true&theme=tokyonight&bg_color=1a1b27&title_color=58a6ff&text_color=c9d1d9)
-
-
----
-
 ## 🎓 Ta'lim va Sertifikatlar
 
 | 🏅 Sertifikat | 📚 Platformasi | 📅 Sana |
