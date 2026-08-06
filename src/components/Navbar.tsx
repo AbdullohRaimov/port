@@ -50,9 +50,9 @@ export const Navbar: React.FC<NavbarProps> = ({ lang, setLang }) => {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between">
-          <a href="#home" className="flex items-center gap-2.5 group">
+          <a href="#home" className="flex items-center gap-3 group">
             <motion.div
-              whileHover={{ rotate: 5, scale: 1.1 }}
+              whileHover={{ rotate: 5, scale: 1.05 }}
               transition={{ type: 'spring', stiffness: 400 }}
               className="w-10 h-10 rounded-xl bg-gradient-to-tr from-emerald-500 via-teal-400 to-cyan-400 flex items-center justify-center font-bold text-black text-xl shadow-[0_0_20px_rgba(57,255,20,0.5)]"
             >
