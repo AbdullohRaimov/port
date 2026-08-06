@@ -46,7 +46,7 @@ export const AnimatedBackground: React.FC = () => {
         this.pulseSpeed = Math.random() * 0.03 + 0.01;
         this.pulseOffset = Math.random() * Math.PI * 2;
       }
-      update(t: number) {
+      update() {
         this.x += this.vx; this.y += this.vy; this.z += this.vz;
         if (Math.abs(this.x) > w) this.vx *= -1;
         if (Math.abs(this.y) > h) this.vy *= -1;
@@ -98,7 +98,7 @@ export const AnimatedBackground: React.FC = () => {
 
       // Project & update nodes
       const projected = nodes.map(n => {
-        n.update(t);
+        n.update();
         return { node: n, ...n.project(t) };
       });
 
