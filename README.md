@@ -1,191 +1,203 @@
-<div align="center">
+&#x20;\<div align="center">
 
-# 👨‍💻 Web Developer Portfolio
+# 👨‍💻 Abdulloh Raimov
 
-### Modern Web Solutions | Responsive Design | Clean Code
+### Aspiring Software Engineer | Web Developer | AI Enthusiast
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)]((https://github.com/AbdullohRaimov))
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/abdulloh-raimov-a1b498398/)
+**Building Modern Web Experiences & Exploring Artificial Intelligence**
 
-</div>
+\
 
----
 
-## <img src="https://media.giphy.com/media/iY9FfVJr0vHBftQcnS/giphy.gif" width="30"/> Salom! Men Kimman?
-
-**Dasturlash dunyasida [X yil] tajribasi bor web developer.** Responsive va performant web ilovalarini yaratishda mutaxassis. Har bir loyihani faqat kod emas, balki sifat va foydalanuvchi tajribasi bilan yarataman.
-
-```
-💼 Mutaxassislik: Full Stack Web Development
-🎯 Ixtisoslash: React, Node.js, Modern Frontend
-🌍 Maqsad: Sifatli va tezkor web ilovalar yaratish
-```
+\</div>
 
 ---
 
-## 🚀 Texnologiyalar & Ko'nikmalar
+## \<img src="[https://media.giphy.com/media/iY9FfVJr0vHBftQcnS/giphy.gif](https://media.giphy.com/media/iY9FfVJr0vHBftQcnS/giphy.gif)" width="30"/> Salom! Men kimman?
 
-<table>
-<tr>
-<td>
-  
+**Men Abdulloh Raimovman** — dasturlash, zamonaviy texnologiyalar va sun'iy intellektga qiziqadigan yosh developer.
+
+Frontend dasturlashni o'rganganman va hozirda bilimlarimni Backend, Software Engineering hamda Artificial Intelligence yo'nalishlarida kengaytirmoqdaman.
+
+Maqsadim — shunchaki kod yozish emas, balki real muammolarni hal qiladigan aqlli va foydali texnologik mahsulotlar yaratish.
+
+```yaml
+👨‍💻 Name: Abdulloh Raimov
+💼 Role: Aspiring Software Engineer
+🌐 Focus: Web Development
+🤖 Interests: Artificial Intelligence & AI Models
+⚙️ Currently Learning: Backend Development
+🎯 Goal: Become an AI & Software Engineer
+📍 Location: Uzbekistan
+```
+
+---
+
+## 🚀 Texnologiyalar va ko'nikmalar
+
+\<table> \<tr> \<td width="33%" valign="top">
+
 ### 🎨 Frontend
-- React / Next.js
-- Vue.js
-- TypeScript
-- Tailwind CSS
+
+- HTML5
+- CSS3
+- JavaScript
 - Responsive Design
+- Modern UI/UX
+- Frontend Development
 
-</td>
-<td>
+\</td>
+\<td width="33%" valign="top">
 
-### 🔧 Backend
-- Node.js / Express
-- Python / Django
-- PostgreSQL
-- MongoDB
-- REST & GraphQL
+### 🔧 Backend & Programming
 
-</td>
-<td>
+- Python
+- Node.js (o'rganish yo'nalishi)
+- Backend Development
+- REST API (o'rganish yo'nalishi)
+- Database Fundamentals
 
-### ⚙️ DevOps
-- Git & GitHub
-- Docker
-- CI/CD
-- Linux
-- AWS / Vercel
+\</td>
+\<td width="33%" valign="top">
 
-</td>
-</tr>
-</table>
+### ⚙️ Tools & Environment
 
----
+- Git
+- GitHub
+- VS Code
+- Windows
+- npm
+- Ollama
 
-## 🏆 Yulduzli Projectlar
-
-### 1️⃣ **E-Commerce Platform**
-
-> Modern olmashuvchi bozor platformasi - 50+ mahsulot katalogi bilan
-
-**🛠️ Stack:** React • Next.js • Node.js • MongoDB • Stripe
-
-**✨ Xususiyatlar:**
-- 🛒 Cart va checkout system
-- 👤 User authentication (JWT)
-- 💳 Payment integration (Stripe)
-- 📱 Fully responsive design
-- ⚡ 90+ Lighthouse score
-
-**🔗 Links:** [Live Demo](https://ecommerce-demo.com) • [GitHub](https://github.com/username/ecommerce)
+\</td>
+\</tr>
+\</table>
 
 ---
 
-### 2️⃣ **Task Management App**
+## 🤖 Artificial Intelligence
 
-> Real-time task management app - drag & drop bilan organize qilish
+Sun'iy intellekt — men eng ko'p qiziqadigan texnologik yo'nalishlardan biri.
 
-**🛠️ Stack:** Vue.js • Firebase • Tailwind CSS
+Maqsadim mahalliy AI modellar bilan ishlashni chuqur o'rganish, ularni dasturlarga integratsiya qilish va kelajakda o'z AI yechimlarimni yaratish.
 
-**✨ Xususiyatlar:**
-- ✅ Real-time updates
-- 🎨 Drag & drop interface
-- 🔔 Smart notifications
-- 📊 Progress tracking
-- 🌙 Dark mode support
+**Qiziqishlarim:**
 
-**🔗 Links:** [Live Demo](https://taskapp-demo.com) • [GitHub](https://github.com/username/taskapp)
-
----
-
-### 3️⃣ **Weather Dashboard**
-
-> Havoni ma'lumot platformasi - real-time ma'lumotlar va grafika
-
-**🛠️ Stack:** React • TypeScript • D3.js • OpenWeather API
-
-**✨ Xususiyatlar:**
-- 🌦️ Real-time weather data
-- 📈 Forecast analytics
-- 🗺️ Interactive maps
-- 📱 Progressive Web App
-- 🚀 Optimized performance
-
-**🔗 Links:** [Live Demo](https://weather-demo.com) • [GitHub](https://github.com/username/weather)
+- 🧠 Large Language Models (LLMs)
+- 🤖 AI-powered Applications
+- ⚡ Local AI Models
+- 🔬 AI Model Development
+- 🔗 AI Integration
+- 🛡️ AI-powered Security
 
 ---
 
-## 🎓 Ta'lim va Sertifikatlar
+## 🏆 Featured Projects
 
-| 🏅 Sertifikat | 📚 Platformasi | 📅 Sana |
-|---|---|---|
-| **Full Stack JavaScript** | FreeCodeCamp | 2023 |
-| **React Advanced** | Udemy | 2023 |
-| **Web Development Bootcamp** | Codecademy | 2022 |
-| **CS Fundamentals** | Harvard (CS50) | 2022 |
+### 1️⃣ ShieldX — AI-Powered Telegram Security Bot
 
----
+> Telegram guruhlarini himoya qilish va moderatsiya qilish uchun yaratilayotgan aqlli xavfsizlik loyihasi.
 
-## 💼 Ishchi Tajribam
+**🛠️ Tech Stack:** Python • Aiogram • SQLite • Ollama • Local AI
 
-#### **Senior Frontend Developer** @ Tech Company
-📅 `2023 - Hozir` | 📍 Remote
+**✨ Main Features:**
 
-✓ React va Next.js proyektlarida lead developer  
-✓ UI/UX optimization va performance tuning  
-✓ Team lead va mentoring  
-✓ API integration va REST design  
+- 🛡️ Automated Group Moderation
+- 🤖 Local AI Integration
+- 🚫 Anti-Spam & Anti-Flood
+- 🔍 Security Monitoring
+- 👮 Admin Control System
+- 🧠 AI-assisted Content Analysis
 
-#### **Full Stack Developer** @ Startup
-📅 `2021 - 2023` | 📍 Hybrid
+**Project Status:** 🚧 Active Development
 
-✓ Web ilovalarning frontend va backend qismini yaratish  
-✓ Database dizayn va optimization  
-✓ CI/CD pipeline setup  
-✓ Production deployment management  
+**🔗 GitHub:** [AbdullohRaimov](https://github.com/AbdullohRaimov)
 
 ---
 
-## 📈 Portfolio Takliflar
+### 2️⃣ Frontend Development Projects
 
-| 🎯 | 📌 |
-|---|---|
-| **Freelance Projectlar** | Har xil sayzadagi loyihalar |
-| **Consultalik** | Tech stack selection va architecture |
-| **Training** | Junior developerlarni mentoring |
-| **Open Source** | Community contributionlar |
+> Zamonaviy va responsive web interfeyslar yaratish bo'yicha amaliy ishlar.
 
----
+**🛠️ Tech Stack:** HTML • CSS • JavaScript
 
-## 💬 Aloqani O'rnatish
+**✨ Focus Areas:**
 
-[![Email](shuxrat.raimov.1607@gmail.com-red?style=for-the-badge&logo=gmail)](mailto:contact@example.com)
-
----
-
-## 🌟 Open Source Contributionlar
-
-⭐ Mashhur loyihalarga hissa qo'shdim:
-- React UI Library - 50+ stars
-- Node.js Middleware - 30+ contributions
-- Documentation improvements
+- 🎨 Modern UI Design
+- 📱 Responsive Web Design
+- ⚡ Clean Code
+- 🧩 Interactive Components
+- 🌐 Web Development
 
 ---
 
-## 📝 Blog & Maqolalar
+## 🎓 Education & Certifications
 
-📖 **Yaqinda nashr qilingan:**
+| 🏅 Certificate       | 📚 Organization |
+| -------------------- | --------------- |
+| Frontend Pro         | Mars IT         |
+| Frontier Certificate | Frontier        |
 
-- 🚀 [React Performance Tips 2024](https://blog.example.com) - Best practices
-- 🎨 [Modern CSS Techniques](https://blog.example.com) - Layout & Design
-- 🔐 [Web Security Essentials](https://blog.example.com) - Important concepts
+*Ta'lim va sertifikatlar bo'limi yangi yutuqlar bilan yangilanib boradi.*
 
 ---
 
-<div align="center">
+## 📈 My Learning Journey
 
-### ⭐ Agar portfolio yoqdiga, yulduzcha qo'ying!
+```text
+Frontend Development    ██████████ Completed learning
+Backend Development     ███░░░░░░░ Learning
+Python Programming      █████░░░░░ Developing
+Artificial Intelligence ███░░░░░░░ Exploring
+Software Engineering    ███░░░░░░░ Learning
+```
 
-Made with ❤️ by [Your Name] | © 2024
+---
 
-</div>
+## 🎯 My Future Goals
+
+- 💻 Become a professional Software Engineer.
+- 🤖 Develop my own Artificial Intelligence models.
+- 🔧 Master Backend Development.
+- 🌐 Build scalable and modern applications.
+- 🎓 Study Software Engineering and Artificial Intelligence.
+- 🌍 Achieve IELTS certification.
+- 🚀 Create useful technology products.
+
+---
+
+## 📊 GitHub Statistics
+
+\<div align="center">
+
+\<img src="[https://github-readme-stats.vercel.app/api?username=AbdullohRaimov&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=AbdullohRaimov\&show_icons=true\&theme=tokyonight\&hide_border=true)" width="49%" />
+
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=AbdullohRaimov&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=AbdullohRaimov\&layout=compact\&theme=tokyonight\&hide_border=true)" width="49%" />
+
+\<img src="[https://streak-stats.demolab.com?user=AbdullohRaimov&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=AbdullohRaimov\&theme=tokyonight\&hide_border=true)" width="70%" />
+
+\</div>
+
+---
+
+## 💬 Contact & Connect
+
+\<div align="center">
+
+
+
+
+
+\</div>
+
+---
+
+\<div align="center">
+
+### ⭐ Learning Today. Building Tomorrow.
+
+**"The future belongs to those who build it."**
+
+Made with ❤️ by **Abdulloh Raimov**
+
+\</div>
